@@ -1,5 +1,977 @@
 [
   {
+    "title": "The Temple of Elemental Evil",
+    "url": "https://gamebounty.st/the-temple-of-elemental-evil-free-pc-download",
+    "slug": "the-temple-of-elemental-evil",
+    "appid": 3843520,
+    "has_appid": true,
+    "sources": "GoG",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/yZ8CMVWRKb",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/xsScEdYo",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://vikingfile.com/f/hVu74nHWH8",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Stellar Mage",
+    "url": "https://gamebounty.st/stellar-mage-free-pc-download",
+    "slug": "stellar-mage",
+    "appid": 5616510,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/BTemSsRc7G",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/eqvgHLWr",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://vikingfile.com/f/JFHimErTV6",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "The Usual, Please",
+    "url": "https://gamebounty.st/the-usual-please-free-pc-download",
+    "slug": "the-usual-please",
+    "appid": 5394070,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/aScXgOXp",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/ZJb3PwC33p",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/JzEF7uo6yH",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Lakeview Cabin Collection",
+    "url": "https://gamebounty.st/lakeview-cabin-collection-free-pc-download",
+    "slug": "lakeview-cabin-collection",
+    "appid": 361990,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/8SWuI4hv57",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/gzTF3gWQ",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/VB7wsftvMw",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "R.U.S.E.™",
+    "url": "https://gamebounty.st/r-u-s-e-tm-free-pc-download",
+    "slug": "r-u-s-e-tm",
+    "appid": 21970,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/8FaEthjXsB",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/Jf5ZSSd2",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://vikingfile.com/f/zQxUYa4tRd",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Pampas & Selene: The Maze of Demons",
+    "url": "https://gamebounty.st/pampas-selene-the-maze-of-demons-free-pc-download",
+    "slug": "pampas-selene-the-maze-of-demons",
+    "appid": 1966220,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/ZD8FJPepT5",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/mX2CX4dBKT",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/5ZyLxBF9",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "G-Darius HD",
+    "url": "https://gamebounty.st/g-darius-hd-free-pc-download",
+    "slug": "g-darius-hd",
+    "appid": 1640160,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/UyWST8HU",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://vikingfile.com/f/aeVhw7Tdtl",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/xXrAN3JDJg",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "The Witch In The Woods",
+    "url": "https://gamebounty.st/the-witch-in-the-woods-free-pc-download",
+    "slug": "the-witch-in-the-woods",
+    "appid": 2425680,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/zhT48Q5M",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/fKuW8zpAt9",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/nLaPkzd8hG",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Zexion",
+    "url": "https://gamebounty.st/zexion-free-pc-download",
+    "slug": "zexion",
+    "appid": 3392510,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/kdTVYYzk",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/yBRGa26qcw",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/0r1NGgSQNc",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Mistward",
+    "url": "https://gamebounty.st/mistward-free-pc-download",
+    "slug": "mistward",
+    "appid": 2618090,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/NwoDtwtByl",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/JDAJ4J8jmg",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/BZjXm9FG",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Terraforming Mars",
+    "url": "https://gamebounty.st/terraforming-mars-free-pc-download",
+    "slug": "terraforming-mars",
+    "appid": 800270,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/hJulGqQE",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/e8pGKKJUhU",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/vc2DyBlMwJ",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Flowers -Le volume sur hiver-",
+    "url": "https://gamebounty.st/flowers-le-volume-sur-hiver-free-pc-download",
+    "slug": "flowers-le-volume-sur-hiver",
+    "appid": 1921560,
+    "has_appid": true,
+    "sources": "GoG",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/EfFeQ5wtTy",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/hvpm3eTkon",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/ihwWUIG5",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Nothing Unusual",
+    "url": "https://gamebounty.st/nothing-unusual-free-pc-download",
+    "slug": "nothing-unusual",
+    "appid": 5198040,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/YfTz6OlHVT",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/cTVGeXg7ft",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Sacred Almanac Traces of Greed",
+    "url": "https://gamebounty.st/sacred-almanac-traces-of-greed-free-pc-download",
+    "slug": "sacred-almanac-traces-of-greed",
+    "appid": 544650,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/3zdpr2NVYd",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/MalzIQ2klf",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "HELLSPRINT",
+    "url": "https://gamebounty.st/hellsprint-free-pc-download",
+    "slug": "hellsprint",
+    "appid": 3711160,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/HyYfzQIGGm",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/GvaEB9wAvs",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Warlordocracy",
+    "url": "https://gamebounty.st/warlordocracy-free-pc-download",
+    "slug": "warlordocracy",
+    "appid": 1748160,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/NffvWeYGYG",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/hZ9ehgG99x",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Soundfall",
+    "url": "https://gamebounty.st/soundfall-free-pc-download",
+    "slug": "soundfall",
+    "appid": 1608700,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/ERPfxMDWsq",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/BmjIvhOHwE",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Drunken Goddess Reflux",
+    "url": "https://gamebounty.st/drunken-goddess-reflux-free-pc-download",
+    "slug": "drunken-goddess-reflux",
+    "appid": 4150720,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/arAGLQpZrK",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/VJuhdtqn4R",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Batman™: Arkham Origins Blackgate - Deluxe Edition",
+    "url": "https://gamebounty.st/batmantm-arkham-origins-blackgate-deluxe-edition-free-pc-download",
+    "slug": "batmantm-arkham-origins-blackgate-deluxe-edition",
+    "appid": 267490,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/mCbyQ0FX62",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/pjwwfsw4cE",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Neon Abyss",
+    "url": "https://gamebounty.st/neon-abyss-free-pc-download",
+    "slug": "neon-abyss",
+    "appid": 788100,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/NU6jbtdZu9",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/eJlwHgYk46",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Chef Life: A Restaurant Simulator",
+    "url": "https://gamebounty.st/chef-life-a-restaurant-simulator-free-pc-download",
+    "slug": "chef-life-a-restaurant-simulator",
+    "appid": 1122340,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/PWMguVfu8r",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/tmAirEdKKh",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Bomb Disposal",
+    "url": "https://gamebounty.st/bomb-disposal-free-pc-download",
+    "slug": "bomb-disposal",
+    "appid": 5404190,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/QNyZXU6CQ5",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/txv2kaCR",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://vikingfile.com/f/zbM3MF7PI6",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "SKALD: Against the Black Priory",
+    "url": "https://gamebounty.st/skald-against-the-black-priory-free-pc-download",
+    "slug": "skald-against-the-black-priory",
+    "appid": 1069160,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/u6SyxnpPOr",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/F2URWYcCkJ",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Ridge Racer™ Unbounded",
+    "url": "https://gamebounty.st/ridge-racertm-unbounded-free-pc-download",
+    "slug": "ridge-racertm-unbounded",
+    "appid": 202310,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/DYsHXmIl1F",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/jvj7bKJS6B",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "The Caligula Effect: Overdose",
+    "url": "https://gamebounty.st/the-caligula-effect-overdose-free-pc-download",
+    "slug": "the-caligula-effect-overdose",
+    "appid": 889600,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/aGJaz0UQMX",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/TA3DCZbMqv",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Among Ashes",
+    "url": "https://gamebounty.st/among-ashes-free-pc-download",
+    "slug": "among-ashes",
+    "appid": 2430900,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/msPSjZgntD",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/rflJ9KN9tW",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Kimi ga Nozomu Eien: Enhanced Edition",
+    "url": "https://gamebounty.st/kimi-ga-nozomu-eien-enhanced-edition-free-pc-download",
+    "slug": "kimi-ga-nozomu-eien-enhanced-edition",
+    "appid": 1777440,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/2axbbcgy6R",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/GMsded5M1Z",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Guns of Eschaton",
+    "url": "https://gamebounty.st/guns-of-eschaton-free-pc-download",
+    "slug": "guns-of-eschaton",
+    "appid": 3734220,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/2oHwnW3VEx",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/TIX7kVhDOB",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/MKGHJx2j9E",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/6NxNeU4P5J",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Lucid Cats",
+    "url": "https://gamebounty.st/lucid-cats-free-pc-download",
+    "slug": "lucid-cats",
+    "appid": 4778540,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/k5hBWNcRPd",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/frZ8uujU5k",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Raider Kid and the Ruby Chest",
+    "url": "https://gamebounty.st/raider-kid-and-the-ruby-chest-free-pc-download",
+    "slug": "raider-kid-and-the-ruby-chest",
+    "appid": 1085040,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/XhAF8vgsBy",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/PuJhck2yvk",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Muri: Wildwoods",
+    "url": "https://gamebounty.st/muri-wildwoods-free-pc-download",
+    "slug": "muri-wildwoods",
+    "appid": 3284200,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/XeYtnChq63",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/ZVq3Dtv2ub",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Maestro VR",
+    "url": "https://gamebounty.st/maestro-vr-free-pc-download",
+    "slug": "maestro-vr",
+    "appid": 1327920,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/GC9LmzNTpf",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/amCV8rFpcp",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Piece and Quiet: A Stained Glass Restoration",
+    "url": "https://gamebounty.st/piece-and-quiet-a-stained-glass-restoration-free-pc-download",
+    "slug": "piece-and-quiet-a-stained-glass-restoration",
+    "appid": 5066090,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/37SwdCNrtd",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/9C5qp3Xz2Y",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Car Down",
+    "url": "https://gamebounty.st/car-down-free-pc-download",
+    "slug": "car-down",
+    "appid": 4578140,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/NAGKsWRTEJ",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/sIAxH6rnEq",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "STRAFE: Gold Edition",
+    "url": "https://gamebounty.st/strafe-gold-edition-free-pc-download",
+    "slug": "strafe-gold-edition",
+    "appid": 442780,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/JGgGha0wWW",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/27BSJSHe9v",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Horde of Distraction",
+    "url": "https://gamebounty.st/horde-of-distraction-free-pc-download",
+    "slug": "horde-of-distraction",
+    "appid": 4167640,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/WJspRmPeGX",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/cTHRHJGw5I",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Arcanum: Of Steamworks and Magick Obscura",
+    "url": "https://gamebounty.st/arcanum-of-steamworks-and-magick-obscura-free-pc-download",
+    "slug": "arcanum-of-steamworks-and-magick-obscura",
+    "appid": 500810,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/9Y8Ho59sjp",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/w5JUepXTVJ",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Demonschool",
+    "url": "https://gamebounty.st/demonschool-free-pc-download",
+    "slug": "demonschool",
+    "appid": 1900250,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/dyVhO1tZIE",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/4g39qr8dvH",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Shaolin Bao",
+    "url": "https://gamebounty.st/shaolin-bao-free-pc-download",
+    "slug": "shaolin-bao",
+    "appid": 2862140,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/a6tpF3YDzT",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/t7KUzAQETs",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "The Scroll of Taiwu : Beyond The Dome",
+    "url": "https://gamebounty.st/the-scroll-of-taiwu-beyond-the-dome-free-pc-download",
+    "slug": "the-scroll-of-taiwu-beyond-the-dome",
+    "appid": 838350,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/vWLTduTlEX",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/tvWvcyXZeC",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Figment 2: Creed Valley",
+    "url": "https://gamebounty.st/figment-2-creed-valley-free-pc-download",
+    "slug": "figment-2-creed-valley",
+    "appid": 1085220,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/qgYHyHBWWG",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/ixBsLGktly",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Waltz and Jam",
+    "url": "https://gamebounty.st/waltz-and-jam-free-pc-download",
+    "slug": "waltz-and-jam",
+    "appid": 2686570,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/Lqj0i4De2V",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/qENmM4wecT",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "OKUREK",
+    "url": "https://gamebounty.st/okurek-free-pc-download",
+    "slug": "okurek",
+    "appid": 4735450,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/2DWKZ923tb",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/nqSrDFJpg0",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Shadows of the Damned: Hella Remastered",
+    "url": "https://gamebounty.st/shadows-of-the-damned-hella-remastered-free-pc-download",
+    "slug": "shadows-of-the-damned-hella-remastered",
+    "appid": 2535440,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/a9z5cBZEAQ",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/i8S9zHgAgM",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "F1 2012™",
+    "url": "https://gamebounty.st/f1-2012tm-free-pc-download",
+    "slug": "f1-2012tm",
+    "appid": 208500,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/vjahfH82mY",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/thaS0LHHBo",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "The Zone - FPV Drone Simulator",
+    "url": "https://gamebounty.st/the-zone-fpv-drone-simulator-free-pc-download",
+    "slug": "the-zone-fpv-drone-simulator",
+    "appid": 3491280,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/rkcsPJhC1j",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/5UCajXyfJ9",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Space Tales",
+    "url": "https://gamebounty.st/space-tales-free-pc-download",
+    "slug": "space-tales",
+    "appid": 2457960,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/hhkWjvkDmR",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/ShtQHYEmsY",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Maze Mice",
+    "url": "https://gamebounty.st/maze-mice-free-pc-download",
+    "slug": "maze-mice",
+    "appid": 3385370,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://vikingfile.com/f/QlRCPssWqX",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://filesyard.com/f/xGpJM7sRTH",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
     "title": "A Real Life Party",
     "url": "https://gamebounty.st/a-real-life-party-free-pc-download",
     "slug": "a-real-life-party",

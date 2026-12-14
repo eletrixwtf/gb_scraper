@@ -1,5 +1,610 @@
 [
   {
+    "title": "Salad Fields",
+    "url": "https://gamebounty.st/salad-fields-free-pc-download",
+    "slug": "salad-fields",
+    "appid": 1162430,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/JZM9HJpXw8",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/PwgVaCUO",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Idle War Legion: WW2",
+    "url": "https://gamebounty.st/idle-war-legion-ww2-free-pc-download",
+    "slug": "idle-war-legion-ww2",
+    "appid": 5480090,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/SGVFrjcl",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/fVWpA2WftB",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Alruna: End of History",
+    "url": "https://gamebounty.st/alruna-end-of-history-free-pc-download",
+    "slug": "alruna-end-of-history",
+    "appid": 3440260,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/WuhaWGIx",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/McFyZ2PJRJ",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Grand Theft Auto VI",
+    "url": "https://gamebounty.st/grand-theft-auto-vi-free-pc-download",
+    "slug": "grand-theft-auto-vi",
+    "appid": "no_id_provided",
+    "has_appid": false,
+    "sources": "Cyberleek + skuza-oss (vodka)",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/vjQaBnYE",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/yKjGIyGD",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/ElPGIpU1",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/YGRtlgOC",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/uHErIzCs",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/yZoYg9jH",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/4lYo5wQ7",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://dropdrive.rip/d/QdocWlNN",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/NsapetKzHJ",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/JnNaG5zmsY",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/CXsRc9UV4Q",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/UAy3meaCYW",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/2uZ7dJvwbC",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/vTHeayVq6N",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/PrxB979BHX",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://filesyard.com/f/FzTezVH6yT",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/tv4Pf86UKx",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/NTsgzQUmyg",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/XC7OkD0HWD",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/SC9MHQ5T9M",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/llGPAS3x45",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/H5PuwkKO9x",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/tJKb3mp5F6",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/B8BGCGHV9t",
+        "host": "vikingfile.com"
+      }
+    ]
+  },
+  {
+    "title": "Greenhouse",
+    "url": "https://gamebounty.st/greenhouse-free-pc-download",
+    "slug": "greenhouse",
+    "appid": 2842250,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/BAdfNKp44Y",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://vikingfile.com/f/hhyReyzFG8",
+        "host": "vikingfile.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/W7DtBcL3",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Collapse",
+    "url": "https://gamebounty.st/collapse-free-pc-download",
+    "slug": "collapse",
+    "appid": 289620,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/umsrG3xdEz",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/z8jrAG86",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Driver: Parallel Lines",
+    "url": "https://gamebounty.st/driver-parallel-lines-free-pc-download",
+    "slug": "driver-parallel-lines",
+    "appid": 21780,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/QHMCard9mg",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/w0BHpqfF",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Little Bettas",
+    "url": "https://gamebounty.st/little-bettas-free-pc-download",
+    "slug": "little-bettas",
+    "appid": 5127690,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/8DsEwgrWht",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/XFvjm5t6",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Kitsune Tails",
+    "url": "https://gamebounty.st/kitsune-tails-free-pc-download",
+    "slug": "kitsune-tails",
+    "appid": 1325260,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/jXTWwzZH",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/SUSbSYhbfC",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Chuzzle 2",
+    "url": "https://gamebounty.st/chuzzle-2-free-pc-download",
+    "slug": "chuzzle-2",
+    "appid": 4157840,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/umxWDqN8AF",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/nltEoje7",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "outside the door",
+    "url": "https://gamebounty.st/outside-the-door-free-pc-download",
+    "slug": "outside-the-door",
+    "appid": 2680680,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/Cwf8uQVVhX",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/vQsoLK6t",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "shatAAAAp!",
+    "url": "https://gamebounty.st/shataaaap-free-pc-download",
+    "slug": "shataaaap",
+    "appid": 4911450,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/XpjogCY4",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/2kk3kU9fNZ",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Bad Faith",
+    "url": "https://gamebounty.st/bad-faith-free-pc-download",
+    "slug": "bad-faith",
+    "appid": 1871790,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/iXh8hETS",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/rVGSPH8xmj",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Deus Ex: Game of the Year Edition",
+    "url": "https://gamebounty.st/deus-ex-game-of-the-year-edition-free-pc-download",
+    "slug": "deus-ex-game-of-the-year-edition",
+    "appid": 6910,
+    "has_appid": true,
+    "sources": "GoG",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/gWBDsxHXMD",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/YRYrqv0x",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Green Again",
+    "url": "https://gamebounty.st/green-again-free-pc-download",
+    "slug": "green-again",
+    "appid": 2718320,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/cT9hcrwece",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/y331pvqE",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Mythmatch",
+    "url": "https://gamebounty.st/mythmatch-free-pc-download",
+    "slug": "mythmatch",
+    "appid": 1778050,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/LbV6Dl9M",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/2hMtCscsjR",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Jimmy and the Pulsating Mass",
+    "url": "https://gamebounty.st/jimmy-and-the-pulsating-mass-free-pc-download",
+    "slug": "jimmy-and-the-pulsating-mass",
+    "appid": 706560,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/eaT7YwTu",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/7Ry2bpUyyk",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "We Are Sisters",
+    "url": "https://gamebounty.st/we-are-sisters-free-pc-download",
+    "slug": "we-are-sisters",
+    "appid": 5055960,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/SvQ4x8Bsy9",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/IXLSUF1Z",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Natsu-Mon: 20th Century Summer Kid",
+    "url": "https://gamebounty.st/natsu-mon-20th-century-summer-kid-free-pc-download",
+    "slug": "natsu-mon-20th-century-summer-kid",
+    "appid": 2839280,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/yt44XW9q2d",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/Y3k6VLmC",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "DreamWorks Trolls Remix Rescue",
+    "url": "https://gamebounty.st/dreamworks-trolls-remix-rescue-free-pc-download",
+    "slug": "dreamworks-trolls-remix-rescue",
+    "appid": 2199930,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/Jwgy3fw3Ku",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/F5QFgPtL",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Rayman: Raving Rabbids",
+    "url": "https://gamebounty.st/rayman-raving-rabbids-free-pc-download",
+    "slug": "rayman-raving-rabbids",
+    "appid": 15080,
+    "has_appid": true,
+    "sources": "GoG",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/HlvW1XcM",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/nspmnD8HwP",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Super Night Riders S1",
+    "url": "https://gamebounty.st/super-night-riders-s1-free-pc-download",
+    "slug": "super-night-riders-s1",
+    "appid": 1836660,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/WHER6VBeKW",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/VSgodJ5x",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Proverbs",
+    "url": "https://gamebounty.st/proverbs-free-pc-download",
+    "slug": "proverbs",
+    "appid": 3083300,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/lnPtCIin",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/PJNSeemX2n",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "[Chilla's Art] Hanako | 花子さん",
+    "url": "https://gamebounty.st/chillas-art-hanako-花子さん-free-pc-download",
+    "slug": "chillas-art-hanako-花子さん",
+    "appid": 1400290,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/lEZp5wPr",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/GSP6EcmnKN",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Arctic Grave",
+    "url": "https://gamebounty.st/arctic-grave-free-pc-download",
+    "slug": "arctic-grave",
+    "appid": 4258680,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/EwXgzQAfap",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/4sTxb8wK",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "YAMIGATARI: FOR3ST",
+    "url": "https://gamebounty.st/yamigatari-for3st-free-pc-download",
+    "slug": "yamigatari-for3st",
+    "appid": 4025010,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/FBkvXy8R",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/nBmWBcbDX4",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Hermitage: Strange Case Files",
+    "url": "https://gamebounty.st/hermitage-strange-case-files-free-pc-download",
+    "slug": "hermitage-strange-case-files",
+    "appid": 1225820,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/94KPsVPc",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/J53Ya2P3ZV",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
     "title": "Furry Shades of Gay 3: Still Gayer",
     "url": "https://gamebounty.st/furry-shades-of-gay-3-still-gayer-free-pc-download",
     "slug": "furry-shades-of-gay-3-still-gayer",

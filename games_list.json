@@ -1,5 +1,803 @@
 [
   {
+    "title": "Tales [PC]",
+    "url": "https://gamebounty.st/tales-pc-free-pc-download",
+    "slug": "tales-pc",
+    "appid": 416250,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/tvNv9kdWrz",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/1AsK0f9E",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Flight Of Nova",
+    "url": "https://gamebounty.st/flight-of-nova-free-pc-download",
+    "slug": "flight-of-nova",
+    "appid": 1069190,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/8WSKPMe5Q4",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/LdUZZlI5",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Dies irae ~Amantes amentes~",
+    "url": "https://gamebounty.st/dies-irae-amantes-amentes-free-pc-download",
+    "slug": "dies-irae-amantes-amentes",
+    "appid": 644540,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/HKTY8T9I",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/CeUdyyN4cC",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "The Angel's Devil Tail - One More Question 2",
+    "url": "https://gamebounty.st/the-angels-devil-tail-one-more-question-2-free-pc-download",
+    "slug": "the-angels-devil-tail-one-more-question-2",
+    "appid": 4017820,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/yJsRGFeUSr",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/cEXM70Op",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Return to Mysterious Island",
+    "url": "https://gamebounty.st/return-to-mysterious-island-free-pc-download",
+    "slug": "return-to-mysterious-island",
+    "appid": 277110,
+    "has_appid": true,
+    "sources": "GoG",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/QdX8uDZG",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/JuAyrHyAvs",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Planet No More",
+    "url": "https://gamebounty.st/planet-no-more-free-pc-download",
+    "slug": "planet-no-more",
+    "appid": 4456110,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/CxcmLWYd",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/2DYVWHaJUN",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Dollhouse: Behind the Broken Mirror",
+    "url": "https://gamebounty.st/dollhouse-behind-the-broken-mirror-free-pc-download",
+    "slug": "dollhouse-behind-the-broken-mirror",
+    "appid": 1791660,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/HjJYHlnA",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/yaWTsucMEX",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Derelict Star",
+    "url": "https://gamebounty.st/derelict-star-free-pc-download",
+    "slug": "derelict-star",
+    "appid": 3641010,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/M0Jihvlc",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/YU5f4e2Jeq",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Beellionaire Incremental: Bee Simulator",
+    "url": "https://gamebounty.st/beellionaire-incremental-bee-simulator-free-pc-download",
+    "slug": "beellionaire-incremental-bee-simulator",
+    "appid": 4970630,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/TOohoic1",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/S4RfVDGSVF",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Engaging Destiny",
+    "url": "https://gamebounty.st/engaging-destiny-free-pc-download",
+    "slug": "engaging-destiny",
+    "appid": 2443990,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/KRiyyaZe",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/AfR6S3j2CA",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Bloodless Heart",
+    "url": "https://gamebounty.st/bloodless-heart-free-pc-download",
+    "slug": "bloodless-heart",
+    "appid": 3957540,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/XXJrAams",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/bpX4SWaScb",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Snow x Hime",
+    "url": "https://gamebounty.st/snow-x-hime-free-pc-download",
+    "slug": "snow-x-hime",
+    "appid": 3771570,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/eS54J9SwVC",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/FToNEbiQ",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Emily Wants To Play",
+    "url": "https://gamebounty.st/emily-wants-to-play-free-pc-download",
+    "slug": "emily-wants-to-play",
+    "appid": 416590,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/ZjqX54aTXu",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/XSd96Ojw",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "UMAMI",
+    "url": "https://gamebounty.st/umami-free-pc-download",
+    "slug": "umami",
+    "appid": 3669360,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/pneAvPSbaH",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/f04Yh2of",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Upload Labs",
+    "url": "https://gamebounty.st/upload-labs-free-pc-download",
+    "slug": "upload-labs",
+    "appid": 3606890,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/qXe2DYjh",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/4Gy8BP232X",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "MELFIAS －Azure and Crimson Verge－",
+    "url": "https://gamebounty.st/melfias-azure-and-crimson-verge-free-pc-download",
+    "slug": "melfias-azure-and-crimson-verge",
+    "appid": 4142300,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/w67gnqngF4",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/x3Tl4IBA",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Ride The Dragon: The Awakening of the Dragon Tamer",
+    "url": "https://gamebounty.st/ride-the-dragon-the-awakening-of-the-dragon-tamer-free-pc-download",
+    "slug": "ride-the-dragon-the-awakening-of-the-dragon-tamer",
+    "appid": 3218160,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/qTSp6scH",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/DCz5Arap5y",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "GOD EATER RESURRECTION",
+    "url": "https://gamebounty.st/god-eater-resurrection-free-pc-download",
+    "slug": "god-eater-resurrection",
+    "appid": 460870,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/VGrqAuxRjx",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/QlCUTCKG",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "RavenVeil",
+    "url": "https://gamebounty.st/ravenveil-free-pc-download",
+    "slug": "ravenveil",
+    "appid": 4905390,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/5ZuuWC5Fw5",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/157QkAPO",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "PC Tycoon 2",
+    "url": "https://gamebounty.st/pc-tycoon-2-free-pc-download",
+    "slug": "pc-tycoon-2",
+    "appid": 2832320,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/vK8UJVqSBZ",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/fls0EH4u",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "GENERAL IDLER",
+    "url": "https://gamebounty.st/general-idler-free-pc-download",
+    "slug": "general-idler",
+    "appid": 3200810,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/GZFnq3KQRn",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/zxXzO1JL",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Sort the Creatures",
+    "url": "https://gamebounty.st/sort-the-creatures-free-pc-download",
+    "slug": "sort-the-creatures",
+    "appid": 5487290,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/HMjkCYOX",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/h93QGMFZ7R",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Augment Anthem",
+    "url": "https://gamebounty.st/augment-anthem-free-pc-download",
+    "slug": "augment-anthem",
+    "appid": 3035960,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/hXBJ3DqNwB",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/VDDwxc1g",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Heroines of Swords & Spells 2",
+    "url": "https://gamebounty.st/heroines-of-swords-spells-2-free-pc-download",
+    "slug": "heroines-of-swords-spells-2",
+    "appid": 3567620,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/sDaJRxZ6A8",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/6qtOjx6g",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Powder Park: Ski Resort Builder",
+    "url": "https://gamebounty.st/powder-park-ski-resort-builder-free-pc-download",
+    "slug": "powder-park-ski-resort-builder",
+    "appid": 4966730,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/1ZYYBP4P",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/4aDQRMZH9G",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Cinema Simulator 2027",
+    "url": "https://gamebounty.st/cinema-simulator-2027-free-pc-download",
+    "slug": "cinema-simulator-2027",
+    "appid": 3098070,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/ehaMfZQtvb",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/y22WXxc2",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "[Chilla's Art] The Radio Station | 深夜放送",
+    "url": "https://gamebounty.st/chillas-art-the-radio-station-深夜放送-free-pc-download",
+    "slug": "chillas-art-the-radio-station-深夜放送",
+    "appid": 1744910,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/RM2AS3il",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/RaMRRBd4S2",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Distant Worlds: Universe",
+    "url": "https://gamebounty.st/distant-worlds-universe-free-pc-download",
+    "slug": "distant-worlds-universe",
+    "appid": 261470,
+    "has_appid": true,
+    "sources": "GoG",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/RuBeAHJaXa",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/t1ncas6G",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "428: Shibuya Scramble",
+    "url": "https://gamebounty.st/428-shibuya-scramble-free-pc-download",
+    "slug": "428-shibuya-scramble",
+    "appid": 648580,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/bTfBZdsxs9",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/PBDfZV7t",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Mhakna Gramura and Fairy Bell",
+    "url": "https://gamebounty.st/mhakna-gramura-and-fairy-bell-free-pc-download",
+    "slug": "mhakna-gramura-and-fairy-bell",
+    "appid": 753220,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/kv9WCVazK4",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/IasgDnNR",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "DreamWorks Dragons: Dawn of New Riders",
+    "url": "https://gamebounty.st/dreamworks-dragons-dawn-of-new-riders-free-pc-download",
+    "slug": "dreamworks-dragons-dawn-of-new-riders",
+    "appid": 896960,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/dRNjhnG2Xh",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/RQPvMhmM",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Desktop Maidens",
+    "url": "https://gamebounty.st/desktop-maidens-free-pc-download",
+    "slug": "desktop-maidens",
+    "appid": 5379530,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/yWHXYfzGBw",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/dnZtQSM0",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Love is Undead",
+    "url": "https://gamebounty.st/love-is-undead-free-pc-download",
+    "slug": "love-is-undead",
+    "appid": 4535780,
+    "has_appid": true,
+    "sources": "Gamebounty CSF",
+    "is_sovereign": false,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/bvHhPAJCvW",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/wupDLGSn",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Valdis Story: Abyssal City",
+    "url": "https://gamebounty.st/valdis-story-abyssal-city-free-pc-download",
+    "slug": "valdis-story-abyssal-city",
+    "appid": 252030,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/NP3UHLUN",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/sQdxnCg6uZ",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Red Life",
+    "url": "https://gamebounty.st/red-life-free-pc-download",
+    "slug": "red-life",
+    "appid": 4632780,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/stZKJJxQPR",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/gMDotjvM",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Kiosco Simulator",
+    "url": "https://gamebounty.st/kiosco-simulator-free-pc-download",
+    "slug": "kiosco-simulator",
+    "appid": 5149680,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/8Ak5e2c2d7",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/2Y98AxwX",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Borderfall",
+    "url": "https://gamebounty.st/borderfall-free-pc-download",
+    "slug": "borderfall",
+    "appid": 5545430,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/aJM94bHyhb",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/RCRvl5hQ",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Dropnauts",
+    "url": "https://gamebounty.st/dropnauts-free-pc-download",
+    "slug": "dropnauts",
+    "appid": 5533400,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/x935YHdnxk",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/xlixxXJT",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "The Wonderland Killings",
+    "url": "https://gamebounty.st/the-wonderland-killings-free-pc-download",
+    "slug": "the-wonderland-killings",
+    "appid": 4097660,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/jxK8YEYfE6",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/osnnxAkp",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "The Second Reality Room: Unspoken Truths",
+    "url": "https://gamebounty.st/the-second-reality-room-unspoken-truths-free-pc-download",
+    "slug": "the-second-reality-room-unspoken-truths",
+    "appid": 3794700,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://dropdrive.rip/d/Z0brTVr6",
+        "host": "dropdrive.rip"
+      },
+      {
+        "url": "https://filesyard.com/f/DGaeSnKCxf",
+        "host": "filesyard.com"
+      }
+    ]
+  },
+  {
+    "title": "Hacknet",
+    "url": "https://gamebounty.st/hacknet-free-pc-download",
+    "slug": "hacknet",
+    "appid": 365450,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/tZQQw7fHYk",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/PjEVq2mu",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
+    "title": "Steps of Debauchery",
+    "url": "https://gamebounty.st/steps-of-debauchery-free-pc-download",
+    "slug": "steps-of-debauchery",
+    "appid": 2649970,
+    "has_appid": true,
+    "sources": "Gamebounty CSF + Sovereign",
+    "is_sovereign": true,
+    "mirrors": [
+      {
+        "url": "https://filesyard.com/f/C83Mq76ceu",
+        "host": "filesyard.com"
+      },
+      {
+        "url": "https://dropdrive.rip/d/9cqJrIHy",
+        "host": "dropdrive.rip"
+      }
+    ]
+  },
+  {
     "title": "MA 2 – President Simulator",
     "url": "https://gamebounty.st/ma-2-president-simulator-free-pc-download",
     "slug": "ma-2-president-simulator",
